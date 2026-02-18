@@ -1,0 +1,19 @@
+{
+  "name": "abap-mcp-hybrid",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "natural": "^8.1.0",
+    "python-shell": "^5.0.0",
+    "zod": "^3.23.8"
+  }
+}
